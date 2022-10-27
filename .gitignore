@@ -85,6 +85,7 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 job_ad_env
+node_modules
+.env
